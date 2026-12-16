@@ -1,0 +1,9 @@
+{
+  "model": "llama3.2",
+  "provider_url": "http://localhost:11434/api/chat",
+  "api_key": null,
+  "critic_temp": 0.0,
+  "critic_seed": 42,
+  "round_budget": 5,
+  "debate": {"num_agents": 3, "num_rounds": 2, "temperature_schedule": [0.7, 0.4], "seed_base": 100}
+}

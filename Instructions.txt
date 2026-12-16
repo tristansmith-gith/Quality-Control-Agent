@@ -1,0 +1,15 @@
+OCR the attached scanned PDF pages and extract every item designator, UPC, and quantity.
+
+Output format: tab-separated, one item per line, no header, no commentary, no code fences:
+<DESIGNATOR>\t<UPC>\t<DESCRIPTION>\t<QTY>
+
+Example of a single correct line:
+PP	41100575678	CLRTN 10MG TABS 100CT	2
+
+Rules:
+- Read every product table on every page, including all sides/panels.
+- Preserve duplicate designators as separate lines; do not merge or deduplicate them.
+- Transcribe descriptions verbatim, including spacing quirks and units like "8oz" / "12OZ".
+- Keep the rows in the order they appear in the document.
+- Skip cells that have no UPC (for example "PRODUCT LOADED AT RETAIL" notes).
+- Output ONLY the tab-separated rows. No preamble, no totals, no explanation.
